@@ -13,11 +13,11 @@ A source-available license template that separates a developer’s choice of too
   <a href="#using-the-template">Use the template</a>
 </p>
 
-> **MITNOAI-1.0 · Private review draft.** This is a custom license, not the MIT License. It does not meet the [OSI Open Source Definition](https://opensource.org/osd) and has not been legally reviewed.
+> **MITNOAI-1.0.** This is a custom license, not the MIT License. It does not meet the [OSI Open Source Definition](https://opensource.org/osd) and has not been legally reviewed.
 
 ## At a glance
 
-| Situation | What the draft says |
+| Situation | What the license says |
 | :-- | :-- |
 | Build on the work, ship it, or sell it | Allowed for recipients outside the exclusion, subject to the license conditions. |
 | Use ChatGPT or Codex on your own project | Allowed for independent developers to process their own requests. It does not grant the provider rights to retain or reuse the work for its own purposes. |
