@@ -32,7 +32,10 @@ Using an AI coding tool and granting its provider rights to your code are two di
 
 1. Read [LICENSE](LICENSE) and review whether the terms fit your project.
 2. Replace the copyright placeholders and identify the material you are licensing.
-3. Check contributor rights and existing terms before applying it to an existing project. Previously granted permissions are not revoked.
+3. See the [completed example](examples/sample-project/) for an example LICENSE
+   and README notice. Read the [template terms](TEMPLATE-TERMS.md) separately
+   for permission to reuse the wording itself.
+4. Check contributor rights and existing terms before applying it to an existing project. Previously granted permissions are not revoked.
 
 This text does not block crawlers or change a service’s data settings. Check the service’s terms and retention controls before submitting code. Enforcement depends on the facts and applicable law.
 
