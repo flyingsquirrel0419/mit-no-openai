@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="MIT + NO OPENAI: Use the tools. Keep your rights." width="860">
 </p>
 
-<h1 align="center">MIT + NO OPENAI</h1>
+<h1 align="center">MITNO · MIT + NO OPENAI</h1>
 
 <p align="center"><strong>Use Codex if you want. That doesn’t grant OpenAI rights to reuse your work.</strong></p>
 
@@ -15,7 +15,7 @@
 
 ## Why this exists
 
-Choosing a coding assistant and deciding who can reuse your work are two separate decisions. MITNOAI-1.0 puts that distinction in writing: it offers broad permissions to most recipients while withholding a grant to OpenAI and the other parties defined in [section 2](LICENSE). It takes inspiration from [MIT + NO CLAUDE](https://github.com/the-shop/mitnc), with its own license text.
+Choosing a coding assistant and deciding who can reuse your work are two separate decisions. **MITNO** is the project name. The license itself is **MITNOAI-1.0**. It puts that distinction in writing: it offers broad permissions to most recipients while withholding a grant to OpenAI and the other parties defined in [section 2](LICENSE). It takes inspiration from [MIT + NO CLAUDE](https://github.com/the-shop/mitnc), with its own license text.
 
 ## What the license covers
 
